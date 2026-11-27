@@ -1,0 +1,74 @@
+/*Esercitazione CSS*/
+
+h1 {
+    color: black;
+    font-size: 24px;
+}
+
+
+
+body {
+    font-size:14px;
+    font-family: Arial, sans-serif;
+    
+    
+}   
+
+
+
+section {
+    margin: 20px;
+}
+
+footer { 
+    background-color: black; 
+    padding: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: black;
+}
+
+#header {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid black;
+}
+
+.highlight {
+    background-color: orange;
+    color:white;
+    padding:4px;
+}
+
+/* Attributo selettore */
+
+a[href^="mailto:"] {
+    color: orange;
+}
+
+/*Selettore di classi Pseudo*/
+
+p::first-line {
+    font-weight: bold;
+    
+}
+
+/*Selettore Combinatore*/
+
+header + main {
+    border-top: 1px solid black ;
+
+}
+
+h1  {
+    color: green !important;
+} 
+
+p {
+    color: red  ;
+    font-size: 16px;
+}
+
